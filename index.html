@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxe Cart | Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style/style.css">
+  <script src="https://kit.fontawesome.com/edf592e5ff.js" crossorigin="anonymous"></script>
+  <link rel="shortcut icon" href="./assets/cart-shopping-solid.png" type="image/x-icon">
+
+  <base target="_blank">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand">Luxe<span>.</span>Cart</a>
+      <ul class="nav-links">
+        <li><a href="#" class="active">Collection</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Accessories</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" aria-label="Search">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="nav-icon-btn" id="cart-toggle-btn" aria-label="Open cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge" id="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Catalogue -->
+  <main>
+    <div class="page-header">
+      <div>
+        <h1>Collection</h1>
+        <p>Curated essentials for the modern wardrobe</p>
+      </div>
+    </div>
+
+    <div class="products-grid" id="products-container">
+      <!-- Products injected by JS -->
+    </div>
+  </main>
+
+  <!-- Cart Overlay & Panel -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <div class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+      <h2>Your Cart <span class="item-count" id="cart-item-count">(0 items)</span></h2>
+      <button class="close-cart-btn" id="close-cart-btn" aria-label="Close cart">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <div class="cart-body" id="cart-body">
+      <div class="cart-empty" id="cart-empty">
+        <div class="cart-empty-icon"><i class="fas fa-shopping-bag"></i></div>
+        <h3>Your cart is empty</h3>
+        <p>Add items from the collection to get started</p>
+      </div>
+      <div id="cart-items-list"></div>
+    </div>
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-summary-row">
+        <span class="label">Subtotal</span>
+        <span class="value" id="cart-subtotal">0 $</span>
+      </div>
+      <div class="cart-summary-row">
+        <span class="label">Shipping</span>
+        <span class="value" style="color:#059669;">Free</span>
+      </div>
+      <div class="cart-summary-row total">
+        <span class="label">Total</span>
+        <span class="value" id="cart-total">0 $</span>
+      </div>
+      <button class="checkout-btn">Proceed to Checkout <i class="fas fa-arrow-right"></i></button>
+      <button class="continue-shopping" id="continue-shopping">Continue Shopping</button>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+
+  <script src="./js/main.js"></script>
+
+</body>
+
+</html>
